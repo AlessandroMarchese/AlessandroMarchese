@@ -7,10 +7,6 @@
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=4493F8&center=true&vCenter=true&width=640&lines=Estimating+what+would+have+happened...;...using+the+reasons+humans+give+for+their+decisions.;Causal+inference+%C3%97+explainable+AI;Treatment+effects+for+real-world+decisions" alt="Typing animation"/>
-</p>
-
-<p align="center">
   <a href="https://alessandromarchese.github.io"><img src="https://img.shields.io/badge/Website-alessandromarchese.github.io-24292f?style=flat-square&logo=githubpages&logoColor=white" alt="Website"/></a>
   <a href="https://scholar.google.com/citations?user=jBQo8-wAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Publications-24292f?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://www.linkedin.com/in/alessandro--marchese/"><img src="https://img.shields.io/badge/LinkedIn-Connect-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
